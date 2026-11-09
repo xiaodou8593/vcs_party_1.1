@@ -1,0 +1,6 @@
+#$(module_prefix)_iter_all
+# 构造迭代直到进度为100%
+# 输出entity @e[tag=vp_instance]
+
+function $(module_prefix)_iter
+execute unless score vp_progress int matches 100.. run function $(module_prefix)_iter_all

@@ -1,0 +1,14 @@
+{
+	"type":"entity_scores",
+	"entity":"this",
+	"scores":{
+		"vp_modular":{
+			"type":"score",
+			"target":{
+				"type":"fixed",
+				"name":"temp_modular"
+			},
+			"score":"int"
+		}
+	}
+}
