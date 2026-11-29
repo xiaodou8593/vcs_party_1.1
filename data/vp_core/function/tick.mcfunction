@@ -16,6 +16,9 @@ execute as @a[scores={vp_modular=0}] run function vp_core:souvenirs/_iter_cd
 # 区域加载
 execute as @e[tag=chunk_area,tag=loading] run function vp_core:utils/chunk_area/main
 
+# 抛射物骑乘者
+execute as @e[tag=arrow_rider] run function vp_core:utils/arrow_rider/main
+
 # 游戏主程序
 execute unless data storage vp_core:io {control_state:"waiting"} run function vp_core:utils/game_control/main
 

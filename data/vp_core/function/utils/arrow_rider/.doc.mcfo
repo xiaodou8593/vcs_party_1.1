@@ -1,0 +1,6 @@
+#vp_core:utils/arrow_rider/doc.mcfo
+
+# arrow_rider临时对象
+_this:{
+	del_func:[storage vp_core:io del_func,String]
+}
