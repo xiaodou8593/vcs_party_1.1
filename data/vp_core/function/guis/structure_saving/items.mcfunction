@@ -49,6 +49,21 @@ item replace entity @s hotbar.4 with minecraft:clay_ball[\
 	}\
 ]
 
+item replace entity @s hotbar.5 with minecraft:clay_ball[\
+	minecraft:custom_data={\
+		iframe_ui:1b,\
+		button:5b\
+	},\
+	minecraft:custom_name={\
+		text:"last structure block",\
+		color:"green"\
+	},\
+	minecraft:item_model="minecraft:structure_block",\
+	minecraft:consumable={\
+		consume_seconds:1024.0f\
+	}\
+]
+
 item replace entity @s hotbar.8 with minecraft:clay_ball[\
 	minecraft:custom_data={\
 		iframe_ui:1b,\

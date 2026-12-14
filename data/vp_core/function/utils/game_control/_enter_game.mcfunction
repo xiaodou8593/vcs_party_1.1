@@ -17,3 +17,7 @@ function vp_core:utils/game_control/build_start with storage vp_core:io control_
 # 切换控制器状态
 data modify storage vp_core:io control_state set value "building"
 tellraw @a ["",{"nbt":"game_name","storage":"vp_core:io","interpret":true}, {"text":" constructing...","color":"gray"}]
+
+# 打印游戏描述
+data modify storage vp_core:io temp set from storage vp_core:io control_plate.game_desc
+execute if data storage vp_core:io temp[0] run function vp_core:utils/game_control/rand_start_desc

@@ -1,0 +1,13 @@
+#$(module_prefix)guis/$(gui_name)/enter
+
+function iframe:player_space/_get
+# 保存末影箱
+execute unless data storage iframe:io player.cache_ender run function iframe:_save_ender
+# 退出计时器
+execute unless data storage iframe:io player.move_timer run data modify storage iframe:io player.move_timer set value 0
+# 页面信息: cur是当前页, totoal是总页数, list是当前页物品（可异步加载）, len是当前页物品数量
+execute unless data storage iframe:io player.page_data run data modify storage iframe:io player.page_data set value {cur:0,total:0,list:[],len:0}
+function $(module_prefix)guis/$(gui_name)/get_page_data
+function iframe:player_space/_store
+
+function $(module_prefix)guis/$(gui_name)/items

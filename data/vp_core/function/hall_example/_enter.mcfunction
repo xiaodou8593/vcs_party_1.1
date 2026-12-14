@@ -16,7 +16,8 @@ data modify entity @e[tag=math_marker,limit=1] Pos set from storage math:io xyz
 execute at @e[tag=math_marker,limit=1] run tp @s ~ ~ ~
 execute at @s run spawnpoint @s ~ ~ ~
 # 标签设置
-function vp_core:player_types/joiner/_be
+execute unless data storage vp_core:io {game_state:"running"} run function vp_core:player_types/joiner/_be
+execute if data storage vp_core:io {game_state:"running"} run function vp_core:hall_example/watch_game
 
 # 死亡/复活设置
 function vp_core:player_space/_get

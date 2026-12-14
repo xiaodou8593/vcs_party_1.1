@@ -32,6 +32,11 @@ execute if score @s iframe_crc_state matches 1 \
 	at @s as @e[tag=math_marker,limit=1] \
 	run function vp_core:guis/structure_saving/tp_structure_block
 
+# 切换结构方块
+execute if score @s iframe_crc_state matches 1 \
+	if data storage iframe:io sel.components."minecraft:custom_data"{button:5b} \
+	run function vp_core:guis/structure_saving/last_structure_block
+
 # 自动切换结构方块
 execute store result score temp_index int run data get storage vp_core:io field_index
 execute if score temp_index int matches 0.. as @e[tag=math_marker,limit=1] run function vp_core:guis/structure_saving/auto_next
@@ -42,6 +47,7 @@ scoreboard players set update_gui int 0
 execute unless data storage iframe:io inv[{Slot:2b}].components."minecraft:custom_data"{button:2b} run scoreboard players set update_gui int 1
 execute unless data storage iframe:io inv[{Slot:3b}].components."minecraft:custom_data"{button:3b} run scoreboard players set update_gui int 1
 execute unless data storage iframe:io inv[{Slot:4b}].components."minecraft:custom_data"{button:4b} run scoreboard players set update_gui int 1
+execute unless data storage iframe:io inv[{Slot:5b}].components."minecraft:custom_data"{button:5b} run scoreboard players set update_gui int 1
 execute if score update_gui int matches 1 run function vp_core:guis/structure_saving/items
 
 # 退出GUI

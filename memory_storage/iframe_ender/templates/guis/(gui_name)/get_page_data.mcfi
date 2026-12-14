@@ -1,0 +1,5 @@
+#$(module_prefix)guis/$(gui_name)/get_page_data
+# $(module_prefix)guis/$(gui_name)/enter调用
+# $(module_prefix)guis/$(gui_name)/last_page调用
+# $(module_prefix)guis/$(gui_name)/next_page调用
+

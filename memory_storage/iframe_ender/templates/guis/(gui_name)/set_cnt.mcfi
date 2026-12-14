@@ -1,0 +1,4 @@
+#$(module_prefix)guis/$(gui_name)/set_cnt
+# $(module_prefix)guis/$(gui_name)/items调用
+
+$data modify entity 0-0-0-0-2 item.components."minecraft:custom_name".text set value "EMERALDS: (temp_cnt)"
